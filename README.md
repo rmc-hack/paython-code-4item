@@ -5,7 +5,7 @@
 ## 📦 الأنظمة
 
 ### 1. Spaghetti
-كود في ملف واحد - بسيط وسريع
+app.py
 
 ### 2. Three Layers
 - presentation
