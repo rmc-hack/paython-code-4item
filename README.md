@@ -80,10 +80,27 @@ app.py
 ❌ العيوب:
 - معقد
 - يحتاج تشغيل أكثر من خدمة
+## 🚀 التشغيل
 
 ---
+### Spaghetti 
 
-## 🚀 التشغيل
+```bash
+cd PYTHON
+python app.py
+```
+### Three Layers
+
+```bash
+cd money_transfer_three_layers
+python app.py
+```
+### MVC
+
+```bash
+cd money_transfer_mvc
+python app.py
+```
 
 ### Microservices
 
