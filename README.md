@@ -92,24 +92,24 @@ python app.py
 ### Three Layers
 
 ```bash
-cd money_transfer_three_layers
+cd PYTHON/money_transfer_three_layers
 python app.py
 ```
 ### MVC
 
 ```bash
-cd money_transfer_mvc
+cd PYTHON/money_transfer_mvc
 python app.py
 ```
 
 ### Microservices
 
 ```bash
-cd money_transfer_microservices/accounts_service
+cd PYTHON/money_transfer_microservices/accounts_service
 python app.py
 
-cd money_transfer_microservices/transfers_service
+cd PYTHON/money_transfer_microservices/transfers_service
 python app.py
 
-cd money_transfer_microservices/desktop_app
+cd PYTHON/money_transfer_microservices/desktop_app
 python app.py
